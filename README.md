@@ -19,7 +19,7 @@
 ## 📁 What's Inside This Portfolio?
 
 ### 🔐 Cybersecurity Research
-Security hardening guides, SOC analyst learning materials, and infrastructure security findings. I am also currently practicing web and application security through authorized bug bounty programs and Hack The Box labs. See the [security and systems project notes](./portfolio/trading-quant-security-automation.md).
+Security hardening guides, SOC analyst learning materials, and infrastructure security findings. I am also currently practicing web and application security through authorized bug bounty programs and Hack The Box labs. I explore AI safety by testing model responses to adversarial prompts in a controlled learning context, and document cybersecurity topics. See the [AI safety and cybersecurity research notes](./portfolio/ai-safety-security-research.md) and [security and systems project notes](./portfolio/trading-quant-security-automation.md).
 
 ### 💹 Trading, Quant/Macro Research & Systems Lab
 A personal project documenting my MNQ futures research workflow, NinjaTrader 8 workspace, macro-data tools, virtualization and networking labs, and automation experiments. The trading workflow is for research and practice; see the [full project notes](./portfolio/trading-quant-security-automation.md).
@@ -73,7 +73,7 @@ Check out the live deployment: **[zavix-store-1-6.vercel.app](https://zavix-stor
 |---------|--------|-------------|
 | Trading Guide | ✅ Complete | Comprehensive crypto trading education |
 | MNQ Trading & Research Workspace | 📝 In Progress | NinjaTrader 8 workflow, macro research, and execution practice |
-| Cybersecurity | 📝 In Progress | Security research, authorized bug bounty practice, and Hack The Box labs |
+| Cybersecurity & AI Safety Learning | 📝 In Progress | Security research, authorized bug bounty practice, Hack The Box labs, AI-safety exploration, and documentation |
 | Video Editing | 📝 Ongoing | Manual editing practice informed by techniques learned from tutorials |
 | n8n Workflows | 🔄 Active | Automation solutions |
 
