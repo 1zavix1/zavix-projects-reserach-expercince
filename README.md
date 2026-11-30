@@ -7,7 +7,7 @@
 
 ## 👋 About Me
 
-**Mohamed Cherif (Zavix)** 
+**Mohamed Cherif (Zavix)**
 - 📍 Based in **Algeria**
 - 🎓 Preparing for **German Ausbildung in Systemintegration**
 - 🔐 Focused on **Cybersecurity & Automation**
@@ -18,7 +18,10 @@
 ## 📁 What's Inside This Portfolio?
 
 ### 🔐 Cybersecurity Research
-Security hardening guides, SOC analyst learning materials, and infrastructure security findings.
+Security hardening guides, SOC analyst learning materials, and infrastructure security findings. I am also currently practicing web and application security through authorized bug bounty programs and Hack The Box labs. See the [security and systems project notes](./portfolio/trading-quant-security-automation.md).
+
+### 💹 Trading, Quant/Macro Research & Systems Lab
+A personal project documenting my MNQ futures research workflow, NinjaTrader 8 workspace, macro-data tools, virtualization and networking labs, and automation experiments. The trading workflow is for research and practice; see the [full project notes](./portfolio/trading-quant-security-automation.md).
 
 ### 💹 Crypto Trading Guide
 **Complete educational guide** covering:
@@ -65,7 +68,8 @@ Check out the live deployment: **[zavix-store-1-6.vercel.app](https://zavix-stor
 | Project | Status | Description |
 |---------|--------|-------------|
 | Trading Guide | ✅ Complete | Comprehensive crypto trading education |
-| Cybersecurity | 📝 In Progress | Security research & learning materials |
+| MNQ Trading & Research Workspace | 📝 In Progress | NinjaTrader 8 workflow, macro research, and execution practice |
+| Cybersecurity | 📝 In Progress | Security research, authorized bug bounty practice, and Hack The Box labs |
 | n8n Workflows | 🔄 Active | Automation solutions |
 
 ---
@@ -75,7 +79,7 @@ Check out the live deployment: **[zavix-store-1-6.vercel.app](https://zavix-stor
 ✅ **Cybersecurity Research** - SOC analyst level content  
 ✅ **Trading Education** - Scam prevention & strategy guides  
 ✅ **Automation** - Real n8n workflow implementations  
-✅ **Open Source** - Share knowledge with the community  
+✅ **Open Source** - Share knowledge with the community
 
 ---
 
