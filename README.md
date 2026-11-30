@@ -12,6 +12,7 @@
 - 🎓 Preparing for **German Ausbildung in Systemintegration**
 - 🔐 Focused on **Cybersecurity & Automation**
 - 💹 Passionate about **Trading Research & Analysis**
+- 🎬 Experienced in hands-on video editing, recreating techniques learned from YouTube tutorials through manual editing rather than relying on AI or ready-made templates
 
 ---
 
@@ -22,6 +23,9 @@ Security hardening guides, SOC analyst learning materials, and infrastructure se
 
 ### 💹 Trading, Quant/Macro Research & Systems Lab
 A personal project documenting my MNQ futures research workflow, NinjaTrader 8 workspace, macro-data tools, virtualization and networking labs, and automation experiments. The trading workflow is for research and practice; see the [full project notes](./portfolio/trading-quant-security-automation.md).
+
+### 🎬 Video Editing
+Hands-on video editing experience, developing skills by studying YouTube tutorials and recreating editing techniques manually. I focus on building edits myself rather than depending on AI-generated edits or ready-made templates.
 
 ### 💹 Crypto Trading Guide
 **Complete educational guide** covering:
@@ -70,6 +74,7 @@ Check out the live deployment: **[zavix-store-1-6.vercel.app](https://zavix-stor
 | Trading Guide | ✅ Complete | Comprehensive crypto trading education |
 | MNQ Trading & Research Workspace | 📝 In Progress | NinjaTrader 8 workflow, macro research, and execution practice |
 | Cybersecurity | 📝 In Progress | Security research, authorized bug bounty practice, and Hack The Box labs |
+| Video Editing | 📝 Ongoing | Manual editing practice informed by techniques learned from tutorials |
 | n8n Workflows | 🔄 Active | Automation solutions |
 
 ---
@@ -79,6 +84,7 @@ Check out the live deployment: **[zavix-store-1-6.vercel.app](https://zavix-stor
 ✅ **Cybersecurity Research** - SOC analyst level content  
 ✅ **Trading Education** - Scam prevention & strategy guides  
 ✅ **Automation** - Real n8n workflow implementations  
+✅ **Video Editing** - Hands-on, manual editing practice  
 ✅ **Open Source** - Share knowledge with the community
 
 ---
